@@ -1,9 +1,8 @@
 # agent-skills
 
-Generic agent skills shared across my repositories. Each skill lives in `skills/<name>/SKILL.md`.
+My own agent profiles and skills, shared across my repositories.
 
-Install into a repo with [`skills`](https://www.npmjs.com/package/skills):
+## Agents
 
-```bash
-npx skills add CptnFizzbin/agent-skills
-```
+- `agents/architecture-reviewer.md`: read-only architecture review of a change.
+- `agents/comment-critic.md`: adversarial, read-only review of comments and prose documentation.
